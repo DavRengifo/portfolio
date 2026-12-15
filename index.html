@@ -519,7 +519,7 @@
         <div class="project-header">
           <div class="project-name"><span class="proj-accent">Harbor</span> — Activity Marketplace</div>
           <div class="project-links">
-            <a class="proj-link live" href="https://marketplace-app-kappa-khaki.vercel.app/" target="_blank" rel="noopener" id="harbor-live">● Live</a>
+            <a class="proj-link live" href="https://harbor.davrengifo.dev/" target="_blank" rel="noopener" id="harbor-live">● Live</a>
             <a class="proj-link" href="https://github.com/DavRengifo/marketplace-app" target="_blank" rel="noopener" id="harbor-github">GitHub →</a>
           </div>
         </div>
@@ -580,8 +580,15 @@
             <div class="feature-item">
               <div class="feature-icon">⚡</div>
               <div class="feature-title" data-i18n="p3.f4.title">Redis Cache</div>
-              <div class="feature-desc" data-i18n="p3.f4.desc">Versioned cache keys · short TTL activities, long TTL filters</div>
+              <div class="feature-desc" data-i18n="p3.f4.desc">Versioned keys · Postgres fallback if Redis fails</div>
             </div>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat"><div class="stat-value">40+</div><div class="stat-label" data-i18n="p3.s1">Tests in CI</div></div>
+            <div class="stat"><div class="stat-value">5–7×</div><div class="stat-label" data-i18n="p3.s2">Faster API</div></div>
+            <div class="stat"><div class="stat-value">10</div><div class="stat-label" data-i18n="p3.s3">REST endpoints</div></div>
+            <div class="stat"><div class="stat-value">500 ms</div><div class="stat-label" data-i18n="p3.s4">Max Redis wait</div></div>
           </div>
         </div>
       </div>
@@ -604,7 +611,6 @@
           <span class="pill">pgvector</span>
           <span class="pill">Embeddings</span>
           <span class="pill">Prompt Engineering</span>
-          <span class="pill">LangChain</span>
         </div>
       </div>
       <div class="skill-card">
@@ -727,7 +733,8 @@
       'p3.f1.title':'Interactive Map','p3.f1.desc':'Leaflet map with activity pins, filter by category & location',
       'p3.f2.title':'Favourites','p3.f2.desc':'Persisted favourites via API, protected by auth',
       'p3.f3.title':'Booking Flow','p3.f3.desc':'Reservation creation, tracking, simulated checkout',
-      'p3.f4.title':'Redis Cache','p3.f4.desc':'Versioned cache keys · short TTL activities, long TTL filters',
+      'p3.f4.title':'Redis Cache','p3.f4.desc':'Versioned keys · Postgres fallback if Redis fails',
+      'p3.s1':'Tests in CI','p3.s2':'Faster API','p3.s3':'REST endpoints','p3.s4':'Max Redis wait',
       'skills.label': 'Skills', 'skills.title': 'Technical stack',
       'cv.label': 'Résumé', 'cv.title': 'View my CV',
       'cv.hint': 'Select a role to open the matching CV in the right language.',
@@ -762,7 +769,8 @@
       'p3.f1.title':'Carte interactive','p3.f1.desc':'Carte Leaflet avec pins d\'activités, filtres catégorie & lieu',
       'p3.f2.title':'Favoris','p3.f2.desc':'Favoris persistés via API, protégés par authentification',
       'p3.f3.title':'Flux de réservation','p3.f3.desc':'Création de bookings, suivi, checkout simulé',
-      'p3.f4.title':'Cache Redis','p3.f4.desc':'Clés de cache versionnées · TTL court activités, long filtres',
+      'p3.f4.title':'Cache Redis','p3.f4.desc':'Clés versionnées · repli sur Postgres si Redis tombe',
+      'p3.s1':'Tests en CI','p3.s2':'API plus rapide','p3.s3':'Endpoints REST','p3.s4':'Attente Redis max',
       'skills.label': 'Compétences', 'skills.title': 'Stack technique',
       'cv.label': 'Curriculum', 'cv.title': 'Voir mon CV',
       'cv.hint': 'Choisissez un métier pour ouvrir le CV correspondant dans la bonne langue.',
@@ -797,7 +805,8 @@
       'p3.f1.title':'Mapa interactivo','p3.f1.desc':'Mapa Leaflet con pins de actividades, filtros categoría y lugar',
       'p3.f2.title':'Favoritos','p3.f2.desc':'Favoritos persistidos por API, protegidos por autenticación',
       'p3.f3.title':'Flujo de reserva','p3.f3.desc':'Creación de reservas, seguimiento, checkout simulado',
-      'p3.f4.title':'Caché Redis','p3.f4.desc':'Claves de caché versionadas · TTL corto actividades, largo filtros',
+      'p3.f4.title':'Caché Redis','p3.f4.desc':'Claves versionadas · respaldo en Postgres si Redis falla',
+      'p3.s1':'Tests en CI','p3.s2':'API más rápida','p3.s3':'Endpoints REST','p3.s4':'Espera Redis máx.',
       'skills.label': 'Habilidades', 'skills.title': 'Stack técnico',
       'cv.label': 'Currículum', 'cv.title': 'Ver mi CV',
       'cv.hint': 'Elige un perfil para abrir el CV correspondiente en el idioma correcto.',
